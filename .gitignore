@@ -1,0 +1,13 @@
+# Dependencies & compiled output
+node_modules/
+out/
+dist/
+
+# VS Code extension packaging & testing
+.vscode-test/
+*.vsix
+
+# OS & logs
+.DS_Store
+*.log
+npm-debug.log*
