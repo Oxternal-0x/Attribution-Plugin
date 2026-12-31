@@ -11,3 +11,8 @@ dist/
 .DS_Store
 *.log
 npm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
