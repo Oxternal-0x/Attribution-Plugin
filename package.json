@@ -7,7 +7,7 @@
   "license": "CC-BY-NC-SA-4.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/attribution-extension.git"
+    "url": "https://github.com/Oxternal-0x/Attribution-Plugin.git"
   },
   "engines": {
     "vscode": "^1.74.0"
